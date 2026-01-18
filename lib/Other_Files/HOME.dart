@@ -40,11 +40,6 @@ class HomePage extends StatelessWidget {
                     );
 
                   }, child: Text('Student Details Form')),
-                  // ElevatedButton(onPressed: () async{
-                  //   Navigator.push(context,
-                  //    MaterialPageRoute(builder: (context) => Studentdetails1()),
-                  //   );
-                  // }, child: Text("Detailas Please")),
                 ],
                 ),
                 
@@ -64,90 +59,6 @@ class HomePage extends StatelessWidget {
     await col.doc('u1').update({'name': 'Sujal'});
   }
 
-  // Future<void> fetchUserByName() async {
-  //   final test = await FirebaseFirestore.instance
-  //       .collection("users")
-  //       .where("name", isEqualTo: "Sujal")
-  //       .get();
-
-  //   for (var doc in test.docs) {
-  //     print(doc.data());
-  //   }
-  // }
-
-  // Future<void> usersdata() async {
-  //   var tests = await FirebaseFirestore.instance.collection("users").where("name").get();
-  //   for(var i in tests.docs){
-  //   print(i.data());
-  //   }
-  // }
-
-  // Future <void> Test()async {
-
-  // final dataTypes = FirebaseFirestore.instance.collection("users").where("name", isEqualTo:  " Suja").get();
-  // //  final test =   await dataTypes.doc('u1').get();
-  // //  print(test);
-
-  // if (dataTypes.toString().isNotEmpty) {
-  //   print(dataTypes.toString().data());
-  // }
-
-  //  if (dataTypes.exists) {
-  //     print(dataTypes.data());   // prints Map<String, dynamic>
-  //   } else {
-  //     print("Document does not exist");
-  //   }
-  //   }
-
-  // Future deleteingdata() async {
-  //   var an = await _db
-  //       .collection('students')
-  //       .doc('tm2MBOrr2Vy5y45cBw6q')
-  //       .delete();
-  //   print("Deleted");
-  // }
-
-  // Future<void> setupsuitup() async {
-  //   await _db.collection('notices').doc('n1').set({
-  //     'message': 'College will be open from tumaraw',
-  //     'Zor se bolo': 'Jo bolta hai wahi hota hai',
-  //   });
-  // }
-
-  // Future <void> updating() async{
-  //   await _db.collection('notices').doc('n1').update({'name':'Yubii',
-  //   'Target':'Most Wanted',
-  //   'crime':'extra paneer ki sabji in shadi',
-  //   });
-
-  // }
-  // void deletingsomething() async{
-  //   await _db.collection('notices').doc('n3').delete();
-  // }
- 
-  // Future<void> newthing() async{
-  //   var a = await _db.collection('students').doc('n1').set({
-
-  //   });
-
-  // void jaihoo() async {
-  //   var b = await _db.collection('teachers').where('active', isEqualTo: 'true').get();
-  //   for(var i in b.docs){
-  //     print(i.data());
-
-  //   }
-  // }
-
-  // Future <void> deleteingdata() async{
-  //   var an = await _db.collection('students').doc('tm2MBOrr2Vy5y45cBw6q').delete();
-  //   print(a.data());
-  // }
-
-  // // Future<Void> maniac() async{
-  // //   await _db.collection('students').
-  // // }
-  // }
-
   Future<void> addingdata() async{
 
      final collections = _db.collection('notices');
@@ -162,23 +73,6 @@ class HomePage extends StatelessWidget {
      }
       await batch.commit();
 
-  }
-
-  Future<void> deletingdata() async{
-
-     final collections = _db.collection('notices');
-     final querySnapshot = await collections.get();
-     final batch = _db.batch();
-
-
-     for(var doc in querySnapshot.docs){
-      batch.update(doc.reference, {
-      'creadetBy': FieldValue.delete(),
-     });
-     }
-      await batch.commit();
-     
-        
   }
 
   Future <void> timefetch() async {

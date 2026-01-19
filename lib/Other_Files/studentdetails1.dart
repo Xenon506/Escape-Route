@@ -16,6 +16,7 @@ class _Studentdetails1State extends State<Studentdetails1> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.blue,
+        foregroundColor: Colors.white,
 
       ),
       body: Column(
@@ -23,6 +24,7 @@ class _Studentdetails1State extends State<Studentdetails1> {
           Form(key: _formKey,
            child: Column(
             children: [
+              ElevatedButton(onPressed: (){}, child: Text('Button')),
 
             ],
            ))

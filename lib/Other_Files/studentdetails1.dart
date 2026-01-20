@@ -15,7 +15,7 @@ class _Studentdetails1State extends State<Studentdetails1> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.blue,
+        backgroundColor: Colors.cyan[800],
         foregroundColor: Colors.white,
 
       ),

@@ -11,7 +11,9 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Firebase Test')),
+      appBar: AppBar(title: const Text('Firebase Test'),
+      backgroundColor: const Color.fromARGB(255, 33, 152, 199),
+      foregroundColor: Colors.white,),
       body: Column(
         children: [
           

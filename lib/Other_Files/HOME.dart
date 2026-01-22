@@ -1,5 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_application_1/Other_Files/choicespage1.dart';
 import 'package:flutter_application_1/Other_Files/studentdetails.dart';
 
 
@@ -42,10 +43,19 @@ class HomePage extends StatelessWidget {
                     );
 
                   }, child: Text('Student Details Form')),
+
                 ],
                 ),
                 
               ),
+
+
+                  ElevatedButton(onPressed: () async{
+                    Navigator.push(context,
+                    MaterialPageRoute(builder: (context) => Choicespage1()),
+                    );
+
+                  }, child: Text('Student Details Form')),
           
         ],
       ),

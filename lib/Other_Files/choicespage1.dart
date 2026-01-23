@@ -11,7 +11,10 @@ class _Choicespage1State extends State<Choicespage1> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+
       backgroundColor: Color.fromARGB(255, 33, 152, 199),
+
+      
     );
   }
 }

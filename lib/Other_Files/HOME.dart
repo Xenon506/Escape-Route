@@ -55,7 +55,7 @@ class HomePage extends StatelessWidget {
                     MaterialPageRoute(builder: (context) => Choicespage1()),
                     );
 
-                  }, child: Text('Student Details Form')),
+                  }, child: Text('Page 1')),
           
         ],
       ),

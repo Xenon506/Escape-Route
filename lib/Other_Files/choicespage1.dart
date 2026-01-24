@@ -13,6 +13,16 @@ class _Choicespage1State extends State<Choicespage1> {
     return Scaffold(
 
       backgroundColor: Color.fromARGB(255, 33, 152, 199),
+      body: Column(
+        children: [
+          DecoratedBox(decoration: BoxDecoration(
+            shape: BoxShape.circle,
+            
+            
+          ))
+        ],
+        
+      ),
 
       
     );

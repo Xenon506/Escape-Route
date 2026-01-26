@@ -23,6 +23,16 @@ class _Choicespage1State extends State<Choicespage1> {
           ),
           child: ElevatedButton(onPressed: (){
             
+          }, child: Text('Yeah Baby')),),
+
+          DecoratedBox(decoration: BoxDecoration(
+            shape: BoxShape.circle,
+            color: Colors.blue,
+            
+            
+          ),
+          child: ElevatedButton(onPressed: (){
+            
           }, child: Text('Yeah Baby')),)
         ],
         
